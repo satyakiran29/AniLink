@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "version": "1.0.0",
+  "name": "Initial Release",
+  "published": "2026-11-27T13:00:00Z",
+  "notes": "https://github.com/satyakiran29/Anilink/releases/tag/v1.0.0",
+  "files": [
+    {
+      "name": "AniLink-1.0.0-x64-setup.exe",
+      "url": "https://github.com/satyakiran29/Anilink/releases/download/v1.0.0/AniLink-1.0.0-x64-setup.exe",
+      "sha256": "<64-char-hex-sha256>",
+      "size": 57871535
+    }
+  ]
+}
